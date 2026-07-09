@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unrender — Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>✦ Unrender</h1>
+    <p class="intro">
+      To turn images into prompts, this extension needs an AI provider. Pick one below,
+      grab a free key, and paste it here. <strong>An API key is like a password that lets
+      this extension use the AI on your behalf. It stays on your computer.</strong>
+    </p>
+
+    <div id="active-banner" hidden>
+      <span class="ab-check">✓</span>
+      <div>
+        <div class="ab-title">Active key</div>
+        <div class="ab-detail" id="active-detail"></div>
+      </div>
+    </div>
+
+    <h2>1. Pick a provider</h2>
+    <div id="cards"></div>
+
+    <section id="setup" hidden>
+      <h2>2. Paste your key</h2>
+      <p id="key-hint" class="hint"></p>
+      <div class="key-row">
+        <input id="key-input" type="password" autocomplete="off" spellcheck="false"
+               placeholder="Paste your API key here">
+        <button id="toggle-key" type="button" title="Show or hide the key">Show</button>
+      </div>
+
+      <label for="model-select">Model to use</label>
+      <select id="model-select"></select>
+
+      <button id="save" type="button">Save &amp; Verify</button>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section id="after">
+      <h2>3. After generating</h2>
+      <label class="check-row">
+        <input type="checkbox" id="auto-open" checked>
+        Automatically open your image tool with the new prompt
+      </label>
+      <label for="platform-select">Image tool</label>
+      <select id="platform-select"></select>
+      <input id="platform-url" type="text" hidden spellcheck="false"
+             placeholder="https://example.com/create?prompt={{prompt}}">
+      <p class="hint">The prompt is always copied to your clipboard too. In a custom URL,
+        <code>{{prompt}}</code> is replaced with the generated prompt.</p>
+    </section>
+
+    <section id="hover">
+      <h2>4. Hover button</h2>
+      <label class="check-row">
+        <input type="checkbox" id="hover-toggle" checked>
+        Show a ✦ button when you hover over large images
+      </label>
+      <label for="disabled-sites">Sites where the button stays hidden (one per line)</label>
+      <textarea id="disabled-sites" rows="4" spellcheck="false" placeholder="example.com"></textarea>
+    </section>
+
+    <footer>
+      <p>Unrender is free, made by
+        <a href="https://www.electricmindai.com" target="_blank" rel="noopener">Electric Mind AI</a>.</p>
+      <p>Need AI images, video, or automation for your business?
+        <a href="https://www.electricmindai.com" target="_blank" rel="noopener">Get in touch →</a></p>
+    </footer>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

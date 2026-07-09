@@ -1,0 +1,5 @@
+.DS_Store
+*.zip
+
+# Internal build/onboarding notes — local only, never pushed (see dev-notes/START-HERE.md)
+dev-notes/

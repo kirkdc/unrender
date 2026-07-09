@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Unrender",
+  "version": "0.1.0",
+  "description": "Turn any image into an AI image-generation prompt. Your key, your data.",
+  "permissions": ["storage", "contextMenus", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["content.js"], "css": ["content.css"], "run_at": "document_idle" }],
+  "options_page": "options.html",
+  "icons": { "128": "logo.png" }
+}

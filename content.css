@@ -1,0 +1,103 @@
+/* Styles for hover button and toast. All rules namespaced .imp-* */
+
+.imp-hover-btn {
+  position: fixed;
+  z-index: 2147483647;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 9px;
+  background: #2196F3;
+  color: #fff;
+  font: 16px/1 system-ui, sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(33, 150, 243, 0.5);
+}
+
+.imp-hover-btn:hover {
+  background: #1976D2;
+}
+
+.imp-hover-btn.imp-loading {
+  animation: imp-spin 1s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes imp-spin {
+  to { transform: rotate(360deg); }
+}
+
+.imp-toast {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  max-width: 380px;
+  background: #1f2430;
+  color: #fff;
+  font: 13px/1.5 system-ui, sans-serif;
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+.imp-toast.imp-error {
+  background: #7f1d1d;
+}
+
+.imp-toast .imp-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.imp-toast .imp-close {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.imp-toast .imp-text {
+  max-height: 30vh;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  user-select: text;
+}
+
+.imp-toast .imp-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.imp-toast .imp-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.imp-toast .imp-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.imp-toast .imp-subtle {
+  opacity: 0.7;
+  font-weight: 400;
+}
