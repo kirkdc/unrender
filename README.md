@@ -1,15 +1,13 @@
 <div align="center">
 
-# ✦ Unrender
+# Unrender ✦
 
 ### Turn any image into a prompt.
 
-See a picture you love anywhere on the web. Unrender reads it and writes the prompt that would recreate it, copied straight to your clipboard, ready to paste into ChatGPT, Midjourney, or Gemini.
+Hover over any image on the web, click on the blue generate button ✦ and Unrender reverse-engineers it into a ready-to-use AI prompt, instantly copied to your clipboard.
 
-<!-- Replace the line below with your demo GIF. Record 8 to 12 seconds:
-     hover a striking image on a real site, click the blue ✦, show the "copied" toast,
-     then paste into ChatGPT. This single asset does more work than the whole README. -->
-![Unrender in action](docs/demo.gif)
+
+![Unrender in action](docs/unrender_demo.gif)
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) &nbsp;
 ![No backend](https://img.shields.io/badge/backend-none-brightgreen) &nbsp;
@@ -24,12 +22,12 @@ A free, open-source Chrome extension by **[Electric Mind AI](https://www.electri
 
 ## Why Unrender
 
-There are plenty of image-to-prompt tools. Here is what makes this one different, worth trusting with your images and your API key:
+There are plenty of image-to-prompt tools. Here is what makes this one different?
 
 - **Open source, top to bottom.** The whole thing is small and readable. No mystery, no lock-in. Audit it yourself.
 - **No servers. No account. No sign-up.** Nothing to create, nothing to cancel, nothing phoning home.
 - **You bring your own key**, so you are never metered, upsold, or throttled behind a paywall. Use the free tiers below and it costs nothing.
-- **Your images go to one place only:** the AI provider *you* chose. Never to us. We do not have a server for them to go to.
+- **Your images go to one place only:** the AI provider *you* chose. Never to us.
 
 ---
 
@@ -45,7 +43,7 @@ You need one thing to start: a **free AI key**. Think of it as a password that l
 2. In Chrome, open `chrome://extensions` (type that into the address bar).
 3. Turn on **Developer mode** (top-right switch), click **Load unpacked**, and pick the unzipped folder.
 
-![Installing Unrender](docs/screenshot-install.png)
+<!-- ![Installing Unrender](docs/screenshot-install.png) -->
 
 ### 2. Connect an AI provider
 
@@ -61,7 +59,7 @@ The setup page opens by itself after installing. Pick one:
 
 Copy the key, paste it into the setup page and click **Save & Verify**. When you see **✓ Connected**, you are done.
 
-![Connecting a provider](docs/screenshot-setup.png)
+<!-- ![Connecting a provider](docs/screenshot-setup.png) -->
 
 ### 3. Use it
 
@@ -72,7 +70,7 @@ Two ways, on any website:
 
 A few seconds later the prompt pops up on screen, already copied to your clipboard. If you like, Unrender opens ChatGPT, Gemini, or your own tool in a new tab so you can paste and go.
 
-![Generating a prompt](docs/screenshot-result.png)
+<!-- ![Generating a prompt](docs/screenshot-result.png) -->
 
 ---
 
@@ -88,7 +86,7 @@ Open the options page (right-click the extension icon, choose **Options**) to:
 
 ## Your privacy, plainly
 
-This matters, so here it is with no hedging:
+This matters, so here it is:
 
 - **No servers.** Unrender has no backend, no account, no sign-up.
 - **Your key stays on your device.** It is stored locally in Chrome and sent only to the AI provider *you* chose, over a secure connection.
@@ -117,9 +115,9 @@ If a browser extension this small is this clean and this careful with your data,
 - **Reels and character work:** [Instagram @electricmindai](https://www.instagram.com/electricmindai)
 - **Longer builds and breakdowns:** [YouTube @electricmindai](https://www.youtube.com/@electricmindai)
 - **More code:** [github.com/kirkdc](https://github.com/kirkdc)
-- **Models:** [Hugging Face](https://huggingface.co/kirkdc)
+- **Civitai:** [Civitai](https://civitai.com/user/ElectricMind)
 
-**Need AI-generated images, video, or automation for your brand?** [Get in touch.](https://www.electricmindai.com)
+**Need AI-generated images, video, or automation for your brand?** [Get in touch.](hello@electricmindai.com)
 
 ---
 
